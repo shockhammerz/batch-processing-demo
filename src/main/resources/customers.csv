@@ -1,0 +1,6 @@
+id,firstName,lastName,email,gender,contactNo,country,dob
+1,Alice,Johnson,alice.johnson@example.com,Female,9876543210,USA,1990-05-14
+2,Bob,Smith,bob.smith@example.com,Male,9876501234,Canada,1988-09-22
+3,Charlie,Brown,charlie.brown@example.com,Male,9123456789,UK,1992-01-10
+4,Diana,Prince,diana.prince@example.com,Female,9988776655,France,1995-07-03
+5,Ethan,Hunt,ethan.hunt@example.com,Male,8899776655,India,1985-12-29

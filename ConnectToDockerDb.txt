@@ -1,0 +1,27 @@
+Note: I have used mySQL docker image using Docker hub desktop
+PreRequisites: Docker Desktop, MySQLShell
+
+Run Docker desktop first, download and run mysql image
+
+Step1: Connect to db using either:
+\connect root@localhost:3306
+\connect root@localhost:3306 --password
+\connect root@localhost:3306/batch_processing_demo
+
+Step2: Switch to SQL mode
+\sql
+
+Step3: check existing DBs
+SHOW DATABASES;
+
+Step4: use this, this db got created as we have defined spring.jpa.hibernate.ddl-auto=create or update, Spring will create automaticallytt
+USE batch_processing_demo;
+
+Step5: hit the get Api we defined and the data will be processed and saved to db
+http://localhost:9191/jobs/importCustomers
+
+Step6: Check the db in Mysqlshell
+SELECT COUNT(*) FROM customers_info;
+
+--shortcut
+mysqlsh --sql root@localhost:3306/batch_processing_demo -p
